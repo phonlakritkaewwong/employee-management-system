@@ -1,0 +1,3 @@
+Programmer{firstname='ponlakrit', lastname='kkk', progSkills=[Java], OT=2000.0, salary=20000.0}
+Programmer{firstname='nnn', lastname='buu', progSkills=[Java], OT=0.0, salary=2000.0}
+Manager{firstname='ebvow', lastname='eohofw', salary=100000.0, bonus=2000.0}

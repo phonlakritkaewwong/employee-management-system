@@ -1,0 +1,18 @@
+=== SAVE ACTION ===
+Total Employees: 1
+Programmer{firstname='nick', lastname='kaewwong', progSkills=[Java], OT=10000.0, salary=23000.0}
+Time: Mon Mar 23 09:48:49 GMT+07:00 2026
+------------------------
+=== SAVE ACTION ===
+Total Employees: 2
+Programmer{firstname='sidaporn', lastname='pasee', progSkills=[Java], OT=0.0, salary=200000.0}
+Intern{firstname='sittipong', lastname='phromsawang', salary=15000.0}
+Time: Tue Mar 24 01:53:52 GMT+07:00 2026
+------------------------
+=== SAVE ACTION ===
+Total Employees: 3
+Programmer{firstname='ponlakrit', lastname='kkk', progSkills=[Java], OT=2000.0, salary=20000.0}
+Programmer{firstname='nnn', lastname='buu', progSkills=[Java], OT=0.0, salary=2000.0}
+Manager{firstname='ebvow', lastname='eohofw', salary=100000.0, bonus=2000.0}
+Time: Tue Mar 24 10:27:51 GMT+07:00 2026
+------------------------
